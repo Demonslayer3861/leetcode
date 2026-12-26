@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0540-single-element-in-a-sorted-array](https://github.com/Demonslayer3861/leetcode/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Demonslayer3861/leetcode/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Demonslayer3861/leetcode/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/Demonslayer3861/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/Demonslayer3861/leetcode/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Demonslayer3861/leetcode/tree/main/0088-merge-sorted-array/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/Demonslayer3861/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -156,4 +158,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0672-bulb-switcher-ii](https://github.com/Demonslayer3861/leetcode/tree/main/0672-bulb-switcher-ii/) | Medium |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3842-toggle-light-bulbs](https://github.com/Demonslayer3861/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3842-toggle-light-bulbs](https://github.com/Demonslayer3861/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 <!---LeetCode Topics End-->
