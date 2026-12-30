@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2053-kth-distinct-string-in-an-array](https://github.com/Demonslayer3861/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Demonslayer3861/leetcode/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/Demonslayer3861/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Demonslayer3861/leetcode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0238-product-of-array-except-self](https://github.com/Demonslayer3861/leetcode/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/Demonslayer3861/leetcode/tree/main/0410-split-array-largest-sum/) | Hard |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Demonslayer3861/leetcode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Ternary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
