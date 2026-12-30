@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/Demonslayer3861/leetcode/tree/main/0058-length-of-last-word/) | Easy |
 | [0344-reverse-string](https://github.com/Demonslayer3861/leetcode/tree/main/0344-reverse-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Demonslayer3861/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Demonslayer3861/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/Demonslayer3861/leetcode/tree/main/0319-bulb-switcher/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/Demonslayer3861/leetcode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Demonslayer3861/leetcode/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Demonslayer3861/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -171,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3842-toggle-light-bulbs](https://github.com/Demonslayer3861/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Demonslayer3861/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
